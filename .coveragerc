@@ -1,0 +1,11 @@
+include app/
+
+omit
+    */tests/*
+    */test_*
+    */venv/*
+    */__pycache__/*
+
+[report]
+show_missing = True
+skip_covered = False

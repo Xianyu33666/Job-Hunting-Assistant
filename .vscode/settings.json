@@ -1,0 +1,39 @@
+{
+  // Python 解释器路径 (使用绝对路径以避免变量解析问题)
+  "python.pythonPath": "d:/github/Job-Hunting-Assistant/venv/Scripts/python.exe",
+  "python.defaultInterpreterPath": "d:/github/Job-Hunting-Assistant/venv/Scripts/python.exe",
+  // 调试配置
+  "python.terminal.activateEnvironment": true,
+  "python.terminal.activateEnvInCurrentTerminal": true,
+  // 代码分析
+  "python.analysis.typeCheckingMode": "basic",
+  "python.analysis.autoImportCompletions": true,
+  // 代码格式化
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": {
+    "source.organizeImports": "explicit"
+  },
+  "python.formatting.provider": "black",
+  // 文件排除
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/*.pyc": true,
+    "**/.pytest_cache": true,
+    "**/node_modules": true,
+    "**/.next": true,
+    "**/dist": true,
+    "**/build": true,
+    "**/venv": false
+  },
+  // 搜索排除
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/.next": true,
+    "**/dist": true,
+    "**/build": true,
+    "**/venv": true,
+    "**/__pycache__": true
+  },
+  "cursorpyright.analysis.autoImportCompletions": true,
+  "cursorpyright.analysis.typeCheckingMode": "basic"
+}

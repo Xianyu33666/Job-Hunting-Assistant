@@ -1,0 +1,15 @@
+{
+  "active_plan": "D:\\github\\Job-Hunting-Assistant\\.sisyphus\\plans\\job-hunting-bugfix.md",
+  "plan_name": "job-hunting-bugfix",
+  "started_at": "2026-02-25T11:45:00Z",
+  "completed_at": "2026-02-25T12:00:00Z",
+  "session_ids": ["atlas_session_1"],
+  "tasks": [
+    {"id": 1, "name": "修复前端无限轮询", "status": "completed", "file": "frontend/src/components/search/SearchProgress.tsx"},
+    {"id": 2, "name": "修复 task_id 生成逻辑", "status": "completed", "file": "app/api/v1/company.py"},
+    {"id": 3, "name": "修复错误信息传递", "status": "completed", "file": "app/api/v1/company.py"},
+    {"id": 4, "name": "添加 API 限流处理", "status": "completed", "files": ["app/tools/search/qianfan_search.py", "app/tools/search/engines.py"]},
+    {"id": 5, "name": "完整代码审查和自测", "status": "completed", "scope": "entire project"}
+  ],
+  "fix_report": "D:\\github\\Job-Hunting-Assistant\\.sisyphus\\FIX_REPORT.md"
+}

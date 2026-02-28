@@ -1,0 +1,2197 @@
+{
+  "config": {
+    "configFile": "D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\playwright.config.ts",
+    "rootDir": "D:/github/Job-Hunting-Assistant/tests/frontend",
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": "D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\global-setup.ts",
+    "globalTeardown": "D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\global-teardown.ts",
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 6
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "D:/github/Job-Hunting-Assistant/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 6
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "D:/github/Job-Hunting-Assistant/tests/frontend",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "D:/github/Job-Hunting-Assistant/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 6
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "D:/github/Job-Hunting-Assistant/tests/frontend",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "D:/github/Job-Hunting-Assistant/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 6
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "D:/github/Job-Hunting-Assistant/tests/frontend",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "D:/github/Job-Hunting-Assistant/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 6
+        },
+        "id": "Mobile Chrome",
+        "name": "Mobile Chrome",
+        "testDir": "D:/github/Job-Hunting-Assistant/tests/frontend",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "D:/github/Job-Hunting-Assistant/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 6
+        },
+        "id": "Mobile Safari",
+        "name": "Mobile Safari",
+        "testDir": "D:/github/Job-Hunting-Assistant/tests/frontend",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "D:/github/Job-Hunting-Assistant/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 6
+        },
+        "id": "Tablet Chrome",
+        "name": "Tablet Chrome",
+        "testDir": "D:/github/Job-Hunting-Assistant/tests/frontend",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.spec.ts"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "html",
+        {
+          "outputFolder": "./playwright-report"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "./test-results.json"
+        }
+      ],
+      [
+        "list",
+        null
+      ],
+      [
+        "line",
+        null
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "runAgents": "none",
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.58.2",
+    "workers": 7,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "test_frontend_flow.spec.ts",
+      "file": "test_frontend_flow.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "企业搜索流程测试",
+          "file": "test_frontend_flow.spec.ts",
+          "line": 56,
+          "column": 6,
+          "specs": [
+            {
+              "title": "搜索页面初始加载 - 验证页面结构和元素",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 11623,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.grid').first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('.grid').first()\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.grid').first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('.grid').first()\u001b[22m\n\n    at D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts:89:28",
+                        "location": {
+                          "file": "D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts",
+                          "column": 28,
+                          "line": 89
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 87 |\u001b[39m     \u001b[90m// 验证功能特性展示\u001b[39m\n \u001b[90m 88 |\u001b[39m     \u001b[36mconst\u001b[39m features \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'.grid'\u001b[39m)\u001b[33m.\u001b[39mfirst()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 89 |\u001b[39m     \u001b[36mawait\u001b[39m expect(features)\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 90 |\u001b[39m     \n \u001b[90m 91 |\u001b[39m     \u001b[36mawait\u001b[39m takeScreenshot(page\u001b[33m,\u001b[39m \u001b[32m'01-search-page-initial'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 92 |\u001b[39m   })\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts",
+                            "column": 28,
+                            "line": 89
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.grid').first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('.grid').first()\u001b[22m\n\n\n  87 |     // 验证功能特性展示\n  88 |     const features = page.locator('.grid').first();\n> 89 |     await expect(features).toBeVisible();\n     |                            ^\n  90 |     \n  91 |     await takeScreenshot(page, '01-search-page-initial');\n  92 |   });\n    at D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts:89:28"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "开始前端交互流程测试\n"
+                        },
+                        {
+                          "text": "测试目标: http://localhost:3000\n"
+                        },
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "前端交互流程测试完成\n"
+                        },
+                        {
+                          "text": "========================================\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-28T05:43:16.934Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\github\\Job-Hunting-Assistant\\test-results\\test_frontend_flow-企业搜索流程测试-搜索页面初始加载---验证页面结构和元素-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\github\\Job-Hunting-Assistant\\test-results\\test_frontend_flow-企业搜索流程测试-搜索页面初始加载---验证页面结构和元素-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts",
+                        "column": 28,
+                        "line": 89
+                      }
+                    },
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 11565,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.grid').first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('.grid').first()\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.grid').first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('.grid').first()\u001b[22m\n\n    at D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts:89:28",
+                        "location": {
+                          "file": "D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts",
+                          "column": 28,
+                          "line": 89
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 87 |\u001b[39m     \u001b[90m// 验证功能特性展示\u001b[39m\n \u001b[90m 88 |\u001b[39m     \u001b[36mconst\u001b[39m features \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'.grid'\u001b[39m)\u001b[33m.\u001b[39mfirst()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 89 |\u001b[39m     \u001b[36mawait\u001b[39m expect(features)\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 90 |\u001b[39m     \n \u001b[90m 91 |\u001b[39m     \u001b[36mawait\u001b[39m takeScreenshot(page\u001b[33m,\u001b[39m \u001b[32m'01-search-page-initial'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 92 |\u001b[39m   })\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts",
+                            "column": 28,
+                            "line": 89
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.grid').first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('.grid').first()\u001b[22m\n\n\n  87 |     // 验证功能特性展示\n  88 |     const features = page.locator('.grid').first();\n> 89 |     await expect(features).toBeVisible();\n     |                            ^\n  90 |     \n  91 |     await takeScreenshot(page, '01-search-page-initial');\n  92 |   });\n    at D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts:89:28"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "开始前端交互流程测试\n"
+                        },
+                        {
+                          "text": "测试目标: http://localhost:3000\n"
+                        },
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "前端交互流程测试完成\n"
+                        },
+                        {
+                          "text": "========================================\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 1,
+                      "startTime": "2026-02-28T05:43:29.757Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\github\\Job-Hunting-Assistant\\test-results\\test_frontend_flow-企业搜索流程测试-搜索页面初始加载---验证页面结构和元素-chromium-retry1\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "D:\\github\\Job-Hunting-Assistant\\test-results\\test_frontend_flow-企业搜索流程测试-搜索页面初始加载---验证页面结构和元素-chromium-retry1\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\github\\Job-Hunting-Assistant\\test-results\\test_frontend_flow-企业搜索流程测试-搜索页面初始加载---验证页面结构和元素-chromium-retry1\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "D:\\github\\Job-Hunting-Assistant\\test-results\\test_frontend_flow-企业搜索流程测试-搜索页面初始加载---验证页面结构和元素-chromium-retry1\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts",
+                        "column": 28,
+                        "line": 89
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "b417b6362a8f8ef4a0a1-872b187f3c6f64e290e9",
+              "file": "test_frontend_flow.spec.ts",
+              "line": 67,
+              "column": 7
+            },
+            {
+              "title": "完整搜索流程 - 从搜索到报告",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 14279,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('[data-testid=\"company-list\"]').or(locator('text=请选择目标企业')).or(locator('text=找到')).first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-testid=\"company-list\"]').or(locator('text=请选择目标企业')).or(locator('text=找到')).first()\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('[data-testid=\"company-list\"]').or(locator('text=请选择目标企业')).or(locator('text=找到')).first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-testid=\"company-list\"]').or(locator('text=请选择目标企业')).or(locator('text=找到')).first()\u001b[22m\n\n    at D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts:134:39",
+                        "location": {
+                          "file": "D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts",
+                          "column": 39,
+                          "line": 134
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 132 |\u001b[39m       page\u001b[33m.\u001b[39mlocator(\u001b[32m'text=找到'\u001b[39m)\n \u001b[90m 133 |\u001b[39m     )\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 134 |\u001b[39m     \u001b[36mawait\u001b[39m expect(companyList\u001b[33m.\u001b[39mfirst())\u001b[33m.\u001b[39mtoBeVisible({ timeout\u001b[33m:\u001b[39m \u001b[35m10000\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 135 |\u001b[39m     \n \u001b[90m 136 |\u001b[39m     \u001b[36mawait\u001b[39m takeScreenshot(page\u001b[33m,\u001b[39m \u001b[32m'03-company-list-page'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 137 |\u001b[39m     \u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts",
+                            "column": 39,
+                            "line": 134
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('[data-testid=\"company-list\"]').or(locator('text=请选择目标企业')).or(locator('text=找到')).first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-testid=\"company-list\"]').or(locator('text=请选择目标企业')).or(locator('text=找到')).first()\u001b[22m\n\n\n  132 |       page.locator('text=找到')\n  133 |     );\n> 134 |     await expect(companyList.first()).toBeVisible({ timeout: 10000 });\n      |                                       ^\n  135 |     \n  136 |     await takeScreenshot(page, '03-company-list-page');\n  137 |     \n    at D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts:134:39"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "开始前端交互流程测试\n"
+                        },
+                        {
+                          "text": "测试目标: http://localhost:3000\n"
+                        },
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "前端交互流程测试完成\n"
+                        },
+                        {
+                          "text": "========================================\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-28T05:43:42.430Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\github\\Job-Hunting-Assistant\\test-results\\test_frontend_flow-企业搜索流程测试-完整搜索流程---从搜索到报告-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\github\\Job-Hunting-Assistant\\test-results\\test_frontend_flow-企业搜索流程测试-完整搜索流程---从搜索到报告-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts",
+                        "column": 39,
+                        "line": 134
+                      }
+                    },
+                    {
+                      "workerIndex": 13,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 14520,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('[data-testid=\"company-list\"]').or(locator('text=请选择目标企业')).or(locator('text=找到')).first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-testid=\"company-list\"]').or(locator('text=请选择目标企业')).or(locator('text=找到')).first()\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('[data-testid=\"company-list\"]').or(locator('text=请选择目标企业')).or(locator('text=找到')).first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-testid=\"company-list\"]').or(locator('text=请选择目标企业')).or(locator('text=找到')).first()\u001b[22m\n\n    at D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts:134:39",
+                        "location": {
+                          "file": "D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts",
+                          "column": 39,
+                          "line": 134
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 132 |\u001b[39m       page\u001b[33m.\u001b[39mlocator(\u001b[32m'text=找到'\u001b[39m)\n \u001b[90m 133 |\u001b[39m     )\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 134 |\u001b[39m     \u001b[36mawait\u001b[39m expect(companyList\u001b[33m.\u001b[39mfirst())\u001b[33m.\u001b[39mtoBeVisible({ timeout\u001b[33m:\u001b[39m \u001b[35m10000\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 135 |\u001b[39m     \n \u001b[90m 136 |\u001b[39m     \u001b[36mawait\u001b[39m takeScreenshot(page\u001b[33m,\u001b[39m \u001b[32m'03-company-list-page'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 137 |\u001b[39m     \u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts",
+                            "column": 39,
+                            "line": 134
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('[data-testid=\"company-list\"]').or(locator('text=请选择目标企业')).or(locator('text=找到')).first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-testid=\"company-list\"]').or(locator('text=请选择目标企业')).or(locator('text=找到')).first()\u001b[22m\n\n\n  132 |       page.locator('text=找到')\n  133 |     );\n> 134 |     await expect(companyList.first()).toBeVisible({ timeout: 10000 });\n      |                                       ^\n  135 |     \n  136 |     await takeScreenshot(page, '03-company-list-page');\n  137 |     \n    at D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts:134:39"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "开始前端交互流程测试\n"
+                        },
+                        {
+                          "text": "测试目标: http://localhost:3000\n"
+                        },
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "前端交互流程测试完成\n"
+                        },
+                        {
+                          "text": "========================================\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 1,
+                      "startTime": "2026-02-28T05:43:57.756Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\github\\Job-Hunting-Assistant\\test-results\\test_frontend_flow-企业搜索流程测试-完整搜索流程---从搜索到报告-chromium-retry1\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "D:\\github\\Job-Hunting-Assistant\\test-results\\test_frontend_flow-企业搜索流程测试-完整搜索流程---从搜索到报告-chromium-retry1\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\github\\Job-Hunting-Assistant\\test-results\\test_frontend_flow-企业搜索流程测试-完整搜索流程---从搜索到报告-chromium-retry1\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "D:\\github\\Job-Hunting-Assistant\\test-results\\test_frontend_flow-企业搜索流程测试-完整搜索流程---从搜索到报告-chromium-retry1\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts",
+                        "column": 39,
+                        "line": 134
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "b417b6362a8f8ef4a0a1-904cc6b476147fba697a",
+              "file": "test_frontend_flow.spec.ts",
+              "line": 97,
+              "column": 7
+            },
+            {
+              "title": "搜索历史功能 - 历史记录显示和点击",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 15,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4277,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "开始前端交互流程测试\n"
+                        },
+                        {
+                          "text": "测试目标: http://localhost:3000\n"
+                        },
+                        {
+                          "text": "========================================\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-28T05:44:13.416Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b417b6362a8f8ef4a0a1-0e0a05147fdc5908b13e",
+              "file": "test_frontend_flow.spec.ts",
+              "line": 199,
+              "column": 7
+            },
+            {
+              "title": "热门搜索功能 - 点击热门企业标签",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 15,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 901,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-28T05:44:17.789Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b417b6362a8f8ef4a0a1-3c12760ff75b9f101ba3",
+              "file": "test_frontend_flow.spec.ts",
+              "line": 236,
+              "column": 7
+            },
+            {
+              "title": "空搜索处理 - 验证搜索按钮禁用状态",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 15,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 906,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "前端交互流程测试完成\n"
+                        },
+                        {
+                          "text": "========================================\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-28T05:44:18.698Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b417b6362a8f8ef4a0a1-c84d2416cfeeae634bb8",
+              "file": "test_frontend_flow.spec.ts",
+              "line": 260,
+              "column": 7
+            },
+            {
+              "title": "企业列表返回按钮 - 返回搜索页面",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 3646,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "开始前端交互流程测试\n"
+                        },
+                        {
+                          "text": "测试目标: http://localhost:3000\n"
+                        },
+                        {
+                          "text": "========================================\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-28T05:43:16.924Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b417b6362a8f8ef4a0a1-e1eb955b7e0cdb703ac7",
+              "file": "test_frontend_flow.spec.ts",
+              "line": 281,
+              "column": 7
+            }
+          ]
+        },
+        {
+          "title": "企业列表组件测试",
+          "file": "test_frontend_flow.spec.ts",
+          "line": 307,
+          "column": 6,
+          "specs": [
+            {
+              "title": "企业列表 - 正确显示企业信息",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "failed",
+                      "duration": 14517,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('text=请选择目标企业').or(locator('h2:has-text(\"企业\")')).first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('text=请选择目标企业').or(locator('h2:has-text(\"企业\")')).first()\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('text=请选择目标企业').or(locator('h2:has-text(\"企业\")')).first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('text=请选择目标企业').or(locator('h2:has-text(\"企业\")')).first()\u001b[22m\n\n    at D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts:317:38",
+                        "location": {
+                          "file": "D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts",
+                          "column": 38,
+                          "line": 317
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 315 |\u001b[39m       page\u001b[33m.\u001b[39mlocator(\u001b[32m'h2:has-text(\"企业\")'\u001b[39m)\n \u001b[90m 316 |\u001b[39m     )\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 317 |\u001b[39m     \u001b[36mawait\u001b[39m expect(listHeader\u001b[33m.\u001b[39mfirst())\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 318 |\u001b[39m     \n \u001b[90m 319 |\u001b[39m     \u001b[90m// 验证匹配统计\u001b[39m\n \u001b[90m 320 |\u001b[39m     \u001b[36mconst\u001b[39m matchStats \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'text=/找到 \\\\d+ 个匹配/'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts",
+                            "column": 38,
+                            "line": 317
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('text=请选择目标企业').or(locator('h2:has-text(\"企业\")')).first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('text=请选择目标企业').or(locator('h2:has-text(\"企业\")')).first()\u001b[22m\n\n\n  315 |       page.locator('h2:has-text(\"企业\")')\n  316 |     );\n> 317 |     await expect(listHeader.first()).toBeVisible();\n      |                                      ^\n  318 |     \n  319 |     // 验证匹配统计\n  320 |     const matchStats = page.locator('text=/找到 \\\\d+ 个匹配/');\n    at D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts:317:38"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "前端交互流程测试完成\n"
+                        },
+                        {
+                          "text": "========================================\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-28T05:43:20.702Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\github\\Job-Hunting-Assistant\\test-results\\test_frontend_flow-企业列表组件测试-企业列表---正确显示企业信息-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\github\\Job-Hunting-Assistant\\test-results\\test_frontend_flow-企业列表组件测试-企业列表---正确显示企业信息-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts",
+                        "column": 38,
+                        "line": 317
+                      }
+                    },
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 1,
+                      "status": "failed",
+                      "duration": 14733,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('text=请选择目标企业').or(locator('h2:has-text(\"企业\")')).first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('text=请选择目标企业').or(locator('h2:has-text(\"企业\")')).first()\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('text=请选择目标企业').or(locator('h2:has-text(\"企业\")')).first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('text=请选择目标企业').or(locator('h2:has-text(\"企业\")')).first()\u001b[22m\n\n    at D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts:317:38",
+                        "location": {
+                          "file": "D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts",
+                          "column": 38,
+                          "line": 317
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 315 |\u001b[39m       page\u001b[33m.\u001b[39mlocator(\u001b[32m'h2:has-text(\"企业\")'\u001b[39m)\n \u001b[90m 316 |\u001b[39m     )\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 317 |\u001b[39m     \u001b[36mawait\u001b[39m expect(listHeader\u001b[33m.\u001b[39mfirst())\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 318 |\u001b[39m     \n \u001b[90m 319 |\u001b[39m     \u001b[90m// 验证匹配统计\u001b[39m\n \u001b[90m 320 |\u001b[39m     \u001b[36mconst\u001b[39m matchStats \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'text=/找到 \\\\d+ 个匹配/'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts",
+                            "column": 38,
+                            "line": 317
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('text=请选择目标企业').or(locator('h2:has-text(\"企业\")')).first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('text=请选择目标企业').or(locator('h2:has-text(\"企业\")')).first()\u001b[22m\n\n\n  315 |       page.locator('h2:has-text(\"企业\")')\n  316 |     );\n> 317 |     await expect(listHeader.first()).toBeVisible();\n      |                                      ^\n  318 |     \n  319 |     // 验证匹配统计\n  320 |     const matchStats = page.locator('text=/找到 \\\\d+ 个匹配/');\n    at D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts:317:38"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "开始前端交互流程测试\n"
+                        },
+                        {
+                          "text": "测试目标: http://localhost:3000\n"
+                        },
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "前端交互流程测试完成\n"
+                        },
+                        {
+                          "text": "========================================\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 1,
+                      "startTime": "2026-02-28T05:43:36.167Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\github\\Job-Hunting-Assistant\\test-results\\test_frontend_flow-企业列表组件测试-企业列表---正确显示企业信息-chromium-retry1\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "D:\\github\\Job-Hunting-Assistant\\test-results\\test_frontend_flow-企业列表组件测试-企业列表---正确显示企业信息-chromium-retry1\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\github\\Job-Hunting-Assistant\\test-results\\test_frontend_flow-企业列表组件测试-企业列表---正确显示企业信息-chromium-retry1\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "D:\\github\\Job-Hunting-Assistant\\test-results\\test_frontend_flow-企业列表组件测试-企业列表---正确显示企业信息-chromium-retry1\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts",
+                        "column": 38,
+                        "line": 317
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "b417b6362a8f8ef4a0a1-95c948be531a3c84e4e7",
+              "file": "test_frontend_flow.spec.ts",
+              "line": 309,
+              "column": 7
+            },
+            {
+              "title": "企业列表 - 企业卡片信息完整性",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 12,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 4380,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "开始前端交互流程测试\n"
+                        },
+                        {
+                          "text": "测试目标: http://localhost:3000\n"
+                        },
+                        {
+                          "text": "========================================\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-28T05:43:52.036Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b417b6362a8f8ef4a0a1-5620a4ed1de46822da60",
+              "file": "test_frontend_flow.spec.ts",
+              "line": 326,
+              "column": 7
+            },
+            {
+              "title": "企业列表 - 点击企业触发选择",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 12,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 4375,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-28T05:43:56.504Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b417b6362a8f8ef4a0a1-be8308a13bceccf1f013",
+              "file": "test_frontend_flow.spec.ts",
+              "line": 349,
+              "column": 7
+            },
+            {
+              "title": "企业列表 - 加载状态显示",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 12,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 4368,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "前端交互流程测试完成\n"
+                        },
+                        {
+                          "text": "========================================\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-28T05:44:00.888Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b417b6362a8f8ef4a0a1-d68007cff74693fe0069",
+              "file": "test_frontend_flow.spec.ts",
+              "line": 369,
+              "column": 7
+            },
+            {
+              "title": "企业列表 - 无结果状态",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 4886,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "开始前端交互流程测试\n"
+                        },
+                        {
+                          "text": "测试目标: http://localhost:3000\n"
+                        },
+                        {
+                          "text": "========================================\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-28T05:43:16.932Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b417b6362a8f8ef4a0a1-665e4aba60f2c8453686",
+              "file": "test_frontend_flow.spec.ts",
+              "line": 390,
+              "column": 7
+            }
+          ]
+        },
+        {
+          "title": "流式进度组件测试",
+          "file": "test_frontend_flow.spec.ts",
+          "line": 417,
+          "column": 6,
+          "specs": [
+            {
+              "title": "流式进度 - 进度页面元素显示",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 3496,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-28T05:43:22.018Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b417b6362a8f8ef4a0a1-0c3f2796b1b108e61556",
+              "file": "test_frontend_flow.spec.ts",
+              "line": 419,
+              "column": 7
+            },
+            {
+              "title": "流式进度 - 进度条和状态显示",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 3372,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-28T05:43:25.523Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b417b6362a8f8ef4a0a1-952e9c98ce348796938b",
+              "file": "test_frontend_flow.spec.ts",
+              "line": 442,
+              "column": 7
+            },
+            {
+              "title": "流式进度 - 日志显示区域",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 3390,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-28T05:43:28.905Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b417b6362a8f8ef4a0a1-c14312e0a9f889506350",
+              "file": "test_frontend_flow.spec.ts",
+              "line": 468,
+              "column": 7
+            },
+            {
+              "title": "流式进度 - 取消按钮功能",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 2365,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "前端交互流程测试完成\n"
+                        },
+                        {
+                          "text": "========================================\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-28T05:43:32.303Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b417b6362a8f8ef4a0a1-2d7b40c9466b29402ed8",
+              "file": "test_frontend_flow.spec.ts",
+              "line": 482,
+              "column": 7
+            }
+          ]
+        },
+        {
+          "title": "报告页面测试",
+          "file": "test_frontend_flow.spec.ts",
+          "line": 503,
+          "column": 6,
+          "specs": [
+            {
+              "title": "报告页面 - 加载报告数据",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 3,
+                      "status": "failed",
+                      "duration": 16320,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('text=正在生成报告').or(locator('text=加载失败').or(locator('text=企业信息'))).first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('text=正在生成报告').or(locator('text=加载失败').or(locator('text=企业信息'))).first()\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('text=正在生成报告').or(locator('text=加载失败').or(locator('text=企业信息'))).first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('text=正在生成报告').or(locator('text=加载失败').or(locator('text=企业信息'))).first()\u001b[22m\n\n    at D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts:517:41",
+                        "location": {
+                          "file": "D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts",
+                          "column": 41,
+                          "line": 517
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 515 |\u001b[39m     )\u001b[33m;\u001b[39m\n \u001b[90m 516 |\u001b[39m     \n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 517 |\u001b[39m     \u001b[36mawait\u001b[39m expect(reportContent\u001b[33m.\u001b[39mfirst())\u001b[33m.\u001b[39mtoBeVisible({ timeout\u001b[33m:\u001b[39m \u001b[35m10000\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 518 |\u001b[39m     \n \u001b[90m 519 |\u001b[39m     \u001b[36mawait\u001b[39m takeScreenshot(page\u001b[33m,\u001b[39m \u001b[32m'09-report-page-loading'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 520 |\u001b[39m   })\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts",
+                            "column": 41,
+                            "line": 517
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('text=正在生成报告').or(locator('text=加载失败').or(locator('text=企业信息'))).first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('text=正在生成报告').or(locator('text=加载失败').or(locator('text=企业信息'))).first()\u001b[22m\n\n\n  515 |     );\n  516 |     \n> 517 |     await expect(reportContent.first()).toBeVisible({ timeout: 10000 });\n      |                                         ^\n  518 |     \n  519 |     await takeScreenshot(page, '09-report-page-loading');\n  520 |   });\n    at D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts:517:41"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "开始前端交互流程测试\n"
+                        },
+                        {
+                          "text": "测试目标: http://localhost:3000\n"
+                        },
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "前端交互流程测试完成\n"
+                        },
+                        {
+                          "text": "========================================\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-28T05:43:16.903Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\github\\Job-Hunting-Assistant\\test-results\\test_frontend_flow-报告页面测试-报告页面---加载报告数据-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\github\\Job-Hunting-Assistant\\test-results\\test_frontend_flow-报告页面测试-报告页面---加载报告数据-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts",
+                        "column": 41,
+                        "line": 517
+                      }
+                    },
+                    {
+                      "workerIndex": 7,
+                      "parallelIndex": 3,
+                      "status": "failed",
+                      "duration": 13822,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('text=正在生成报告').or(locator('text=加载失败').or(locator('text=企业信息'))).first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('text=正在生成报告').or(locator('text=加载失败').or(locator('text=企业信息'))).first()\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('text=正在生成报告').or(locator('text=加载失败').or(locator('text=企业信息'))).first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('text=正在生成报告').or(locator('text=加载失败').or(locator('text=企业信息'))).first()\u001b[22m\n\n    at D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts:517:41",
+                        "location": {
+                          "file": "D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts",
+                          "column": 41,
+                          "line": 517
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 515 |\u001b[39m     )\u001b[33m;\u001b[39m\n \u001b[90m 516 |\u001b[39m     \n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 517 |\u001b[39m     \u001b[36mawait\u001b[39m expect(reportContent\u001b[33m.\u001b[39mfirst())\u001b[33m.\u001b[39mtoBeVisible({ timeout\u001b[33m:\u001b[39m \u001b[35m10000\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 518 |\u001b[39m     \n \u001b[90m 519 |\u001b[39m     \u001b[36mawait\u001b[39m takeScreenshot(page\u001b[33m,\u001b[39m \u001b[32m'09-report-page-loading'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 520 |\u001b[39m   })\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts",
+                            "column": 41,
+                            "line": 517
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('text=正在生成报告').or(locator('text=加载失败').or(locator('text=企业信息'))).first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('text=正在生成报告').or(locator('text=加载失败').or(locator('text=企业信息'))).first()\u001b[22m\n\n\n  515 |     );\n  516 |     \n> 517 |     await expect(reportContent.first()).toBeVisible({ timeout: 10000 });\n      |                                         ^\n  518 |     \n  519 |     await takeScreenshot(page, '09-report-page-loading');\n  520 |   });\n    at D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts:517:41"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "开始前端交互流程测试\n"
+                        },
+                        {
+                          "text": "测试目标: http://localhost:3000\n"
+                        },
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "前端交互流程测试完成\n"
+                        },
+                        {
+                          "text": "========================================\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 1,
+                      "startTime": "2026-02-28T05:43:34.320Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\github\\Job-Hunting-Assistant\\test-results\\test_frontend_flow-报告页面测试-报告页面---加载报告数据-chromium-retry1\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "D:\\github\\Job-Hunting-Assistant\\test-results\\test_frontend_flow-报告页面测试-报告页面---加载报告数据-chromium-retry1\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\github\\Job-Hunting-Assistant\\test-results\\test_frontend_flow-报告页面测试-报告页面---加载报告数据-chromium-retry1\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "D:\\github\\Job-Hunting-Assistant\\test-results\\test_frontend_flow-报告页面测试-报告页面---加载报告数据-chromium-retry1\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts",
+                        "column": 41,
+                        "line": 517
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "b417b6362a8f8ef4a0a1-52836dfa4a7d61431419",
+              "file": "test_frontend_flow.spec.ts",
+              "line": 505,
+              "column": 7
+            },
+            {
+              "title": "报告页面 - 标签导航",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 11,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 4424,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "开始前端交互流程测试\n"
+                        },
+                        {
+                          "text": "测试目标: http://localhost:3000\n"
+                        },
+                        {
+                          "text": "========================================\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-28T05:43:49.249Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b417b6362a8f8ef4a0a1-cc32807161bbc19e84a4",
+              "file": "test_frontend_flow.spec.ts",
+              "line": 522,
+              "column": 7
+            },
+            {
+              "title": "报告页面 - 信息区块显示",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 11,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 4320,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-28T05:43:53.764Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b417b6362a8f8ef4a0a1-4af49b4af193a33fb295",
+              "file": "test_frontend_flow.spec.ts",
+              "line": 554,
+              "column": 7
+            },
+            {
+              "title": "报告页面 - 导出功能",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 11,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 4338,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-28T05:43:58.091Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b417b6362a8f8ef4a0a1-4b3cc8bdbbf01cb8a105",
+              "file": "test_frontend_flow.spec.ts",
+              "line": 575,
+              "column": 7
+            },
+            {
+              "title": "报告页面 - 分享功能",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 11,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 4302,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "前端交互流程测试完成\n"
+                        },
+                        {
+                          "text": "========================================\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-28T05:44:02.437Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b417b6362a8f8ef4a0a1-b75cabd988f3c4c0cb0e",
+              "file": "test_frontend_flow.spec.ts",
+              "line": 601,
+              "column": 7
+            },
+            {
+              "title": "报告页面 - 返回首页",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 4,
+                      "status": "passed",
+                      "duration": 7329,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "开始前端交互流程测试\n"
+                        },
+                        {
+                          "text": "测试目标: http://localhost:3000\n"
+                        },
+                        {
+                          "text": "========================================\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-28T05:43:16.943Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b417b6362a8f8ef4a0a1-281746065ab8d1c198ab",
+              "file": "test_frontend_flow.spec.ts",
+              "line": 625,
+              "column": 7
+            },
+            {
+              "title": "报告页面 - 错误状态处理",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 4,
+                      "status": "passed",
+                      "duration": 3374,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-28T05:43:24.429Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b417b6362a8f8ef4a0a1-3cd5fdf43606939a37de",
+              "file": "test_frontend_flow.spec.ts",
+              "line": 645,
+              "column": 7
+            }
+          ]
+        },
+        {
+          "title": "响应式设计测试",
+          "file": "test_frontend_flow.spec.ts",
+          "line": 678,
+          "column": 6,
+          "specs": [
+            {
+              "title": "移动端视图 - 搜索页面",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 4,
+                      "status": "passed",
+                      "duration": 2371,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-28T05:43:27.813Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b417b6362a8f8ef4a0a1-a35f6085062411265108",
+              "file": "test_frontend_flow.spec.ts",
+              "line": 680,
+              "column": 7
+            },
+            {
+              "title": "平板视图 - 企业列表",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 4,
+                      "status": "failed",
+                      "duration": 13498,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('text=请选择目标企业').or(locator('text=找到')).first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('text=请选择目标企业').or(locator('text=找到')).first()\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('text=请选择目标企业').or(locator('text=找到')).first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('text=请选择目标企业').or(locator('text=找到')).first()\u001b[22m\n\n    at D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts:701:39",
+                        "location": {
+                          "file": "D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts",
+                          "column": 39,
+                          "line": 701
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 699 |\u001b[39m       page\u001b[33m.\u001b[39mlocator(\u001b[32m'text=找到'\u001b[39m)\n \u001b[90m 700 |\u001b[39m     )\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 701 |\u001b[39m     \u001b[36mawait\u001b[39m expect(listContent\u001b[33m.\u001b[39mfirst())\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 702 |\u001b[39m     \n \u001b[90m 703 |\u001b[39m     \u001b[36mawait\u001b[39m takeScreenshot(page\u001b[33m,\u001b[39m \u001b[32m'14-tablet-company-list'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 704 |\u001b[39m   })\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts",
+                            "column": 39,
+                            "line": 701
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('text=请选择目标企业').or(locator('text=找到')).first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('text=请选择目标企业').or(locator('text=找到')).first()\u001b[22m\n\n\n  699 |       page.locator('text=找到')\n  700 |     );\n> 701 |     await expect(listContent.first()).toBeVisible();\n      |                                       ^\n  702 |     \n  703 |     await takeScreenshot(page, '14-tablet-company-list');\n  704 |   });\n    at D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts:701:39"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "前端交互流程测试完成\n"
+                        },
+                        {
+                          "text": "========================================\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-28T05:43:30.194Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\github\\Job-Hunting-Assistant\\test-results\\test_frontend_flow-响应式设计测试-平板视图---企业列表-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\github\\Job-Hunting-Assistant\\test-results\\test_frontend_flow-响应式设计测试-平板视图---企业列表-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts",
+                        "column": 39,
+                        "line": 701
+                      }
+                    },
+                    {
+                      "workerIndex": 10,
+                      "parallelIndex": 2,
+                      "status": "failed",
+                      "duration": 13790,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('text=请选择目标企业').or(locator('text=找到')).first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('text=请选择目标企业').or(locator('text=找到')).first()\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('text=请选择目标企业').or(locator('text=找到')).first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('text=请选择目标企业').or(locator('text=找到')).first()\u001b[22m\n\n    at D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts:701:39",
+                        "location": {
+                          "file": "D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts",
+                          "column": 39,
+                          "line": 701
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 699 |\u001b[39m       page\u001b[33m.\u001b[39mlocator(\u001b[32m'text=找到'\u001b[39m)\n \u001b[90m 700 |\u001b[39m     )\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 701 |\u001b[39m     \u001b[36mawait\u001b[39m expect(listContent\u001b[33m.\u001b[39mfirst())\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 702 |\u001b[39m     \n \u001b[90m 703 |\u001b[39m     \u001b[36mawait\u001b[39m takeScreenshot(page\u001b[33m,\u001b[39m \u001b[32m'14-tablet-company-list'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 704 |\u001b[39m   })\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts",
+                            "column": 39,
+                            "line": 701
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('text=请选择目标企业').or(locator('text=找到')).first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('text=请选择目标企业').or(locator('text=找到')).first()\u001b[22m\n\n\n  699 |       page.locator('text=找到')\n  700 |     );\n> 701 |     await expect(listContent.first()).toBeVisible();\n      |                                       ^\n  702 |     \n  703 |     await takeScreenshot(page, '14-tablet-company-list');\n  704 |   });\n    at D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts:701:39"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "开始前端交互流程测试\n"
+                        },
+                        {
+                          "text": "测试目标: http://localhost:3000\n"
+                        },
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "前端交互流程测试完成\n"
+                        },
+                        {
+                          "text": "========================================\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 1,
+                      "startTime": "2026-02-28T05:43:44.655Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\github\\Job-Hunting-Assistant\\test-results\\test_frontend_flow-响应式设计测试-平板视图---企业列表-chromium-retry1\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "D:\\github\\Job-Hunting-Assistant\\test-results\\test_frontend_flow-响应式设计测试-平板视图---企业列表-chromium-retry1\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\github\\Job-Hunting-Assistant\\test-results\\test_frontend_flow-响应式设计测试-平板视图---企业列表-chromium-retry1\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "D:\\github\\Job-Hunting-Assistant\\test-results\\test_frontend_flow-响应式设计测试-平板视图---企业列表-chromium-retry1\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts",
+                        "column": 39,
+                        "line": 701
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "b417b6362a8f8ef4a0a1-a48f439835c9147749a1",
+              "file": "test_frontend_flow.spec.ts",
+              "line": 693,
+              "column": 7
+            },
+            {
+              "title": "桌面端视图 - 报告页面",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 14,
+                      "parallelIndex": 2,
+                      "status": "failed",
+                      "duration": 13400,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('main').or(locator('[role=\"main\"]')).first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('main').or(locator('[role=\"main\"]')).first()\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('main').or(locator('[role=\"main\"]')).first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('main').or(locator('[role=\"main\"]')).first()\u001b[22m\n\n    at D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts:715:41",
+                        "location": {
+                          "file": "D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts",
+                          "column": 41,
+                          "line": 715
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 713 |\u001b[39m       page\u001b[33m.\u001b[39mlocator(\u001b[32m'[role=\"main\"]'\u001b[39m)\n \u001b[90m 714 |\u001b[39m     )\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 715 |\u001b[39m     \u001b[36mawait\u001b[39m expect(reportContent\u001b[33m.\u001b[39mfirst())\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 716 |\u001b[39m     \n \u001b[90m 717 |\u001b[39m     \u001b[36mawait\u001b[39m takeScreenshot(page\u001b[33m,\u001b[39m \u001b[32m'15-desktop-report-page'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 718 |\u001b[39m   })\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts",
+                            "column": 41,
+                            "line": 715
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('main').or(locator('[role=\"main\"]')).first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('main').or(locator('[role=\"main\"]')).first()\u001b[22m\n\n\n  713 |       page.locator('[role=\"main\"]')\n  714 |     );\n> 715 |     await expect(reportContent.first()).toBeVisible();\n      |                                         ^\n  716 |     \n  717 |     await takeScreenshot(page, '15-desktop-report-page');\n  718 |   });\n    at D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts:715:41"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "开始前端交互流程测试\n"
+                        },
+                        {
+                          "text": "测试目标: http://localhost:3000\n"
+                        },
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "前端交互流程测试完成\n"
+                        },
+                        {
+                          "text": "========================================\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-28T05:43:59.674Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\github\\Job-Hunting-Assistant\\test-results\\test_frontend_flow-响应式设计测试-桌面端视图---报告页面-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\github\\Job-Hunting-Assistant\\test-results\\test_frontend_flow-响应式设计测试-桌面端视图---报告页面-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts",
+                        "column": 41,
+                        "line": 715
+                      }
+                    },
+                    {
+                      "workerIndex": 16,
+                      "parallelIndex": 1,
+                      "status": "failed",
+                      "duration": 13777,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('main').or(locator('[role=\"main\"]')).first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('main').or(locator('[role=\"main\"]')).first()\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('main').or(locator('[role=\"main\"]')).first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('main').or(locator('[role=\"main\"]')).first()\u001b[22m\n\n    at D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts:715:41",
+                        "location": {
+                          "file": "D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts",
+                          "column": 41,
+                          "line": 715
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 713 |\u001b[39m       page\u001b[33m.\u001b[39mlocator(\u001b[32m'[role=\"main\"]'\u001b[39m)\n \u001b[90m 714 |\u001b[39m     )\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 715 |\u001b[39m     \u001b[36mawait\u001b[39m expect(reportContent\u001b[33m.\u001b[39mfirst())\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 716 |\u001b[39m     \n \u001b[90m 717 |\u001b[39m     \u001b[36mawait\u001b[39m takeScreenshot(page\u001b[33m,\u001b[39m \u001b[32m'15-desktop-report-page'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 718 |\u001b[39m   })\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts",
+                            "column": 41,
+                            "line": 715
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('main').or(locator('[role=\"main\"]')).first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('main').or(locator('[role=\"main\"]')).first()\u001b[22m\n\n\n  713 |       page.locator('[role=\"main\"]')\n  714 |     );\n> 715 |     await expect(reportContent.first()).toBeVisible();\n      |                                         ^\n  716 |     \n  717 |     await takeScreenshot(page, '15-desktop-report-page');\n  718 |   });\n    at D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts:715:41"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "开始前端交互流程测试\n"
+                        },
+                        {
+                          "text": "测试目标: http://localhost:3000\n"
+                        },
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "前端交互流程测试完成\n"
+                        },
+                        {
+                          "text": "========================================\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 1,
+                      "startTime": "2026-02-28T05:44:14.136Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\github\\Job-Hunting-Assistant\\test-results\\test_frontend_flow-响应式设计测试-桌面端视图---报告页面-chromium-retry1\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "D:\\github\\Job-Hunting-Assistant\\test-results\\test_frontend_flow-响应式设计测试-桌面端视图---报告页面-chromium-retry1\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\github\\Job-Hunting-Assistant\\test-results\\test_frontend_flow-响应式设计测试-桌面端视图---报告页面-chromium-retry1\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "D:\\github\\Job-Hunting-Assistant\\test-results\\test_frontend_flow-响应式设计测试-桌面端视图---报告页面-chromium-retry1\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\github\\Job-Hunting-Assistant\\tests\\frontend\\test_frontend_flow.spec.ts",
+                        "column": 41,
+                        "line": 715
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "b417b6362a8f8ef4a0a1-2fcce39eb99a31a1cf11",
+              "file": "test_frontend_flow.spec.ts",
+              "line": 706,
+              "column": 7
+            }
+          ]
+        },
+        {
+          "title": "性能测试",
+          "file": "test_frontend_flow.spec.ts",
+          "line": 725,
+          "column": 6,
+          "specs": [
+            {
+              "title": "页面加载性能 - 搜索页面",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 5,
+                      "status": "passed",
+                      "duration": 1477,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "开始前端交互流程测试\n"
+                        },
+                        {
+                          "text": "测试目标: http://localhost:3000\n"
+                        },
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "搜索页面加载时间: 1184ms\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-28T05:43:16.945Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b417b6362a8f8ef4a0a1-2947a68d50726f1a3275",
+              "file": "test_frontend_flow.spec.ts",
+              "line": 727,
+              "column": 7
+            },
+            {
+              "title": "页面加载性能 - 报告页面",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 5,
+                      "status": "passed",
+                      "duration": 1750,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "报告页面加载时间: 1656ms\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-28T05:43:18.555Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b417b6362a8f8ef4a0a1-a797157327fee55b898c",
+              "file": "test_frontend_flow.spec.ts",
+              "line": 740,
+              "column": 7
+            },
+            {
+              "title": "搜索响应性能",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 5,
+                      "status": "passed",
+                      "duration": 3521,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "搜索响应时间: 3075ms\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-28T05:43:20.313Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b417b6362a8f8ef4a0a1-85d59aa24f9eb82dd122",
+              "file": "test_frontend_flow.spec.ts",
+              "line": 752,
+              "column": 7
+            }
+          ]
+        },
+        {
+          "title": "可访问性测试",
+          "file": "test_frontend_flow.spec.ts",
+          "line": 775,
+          "column": 6,
+          "specs": [
+            {
+              "title": "搜索页面 - 键盘导航",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 5,
+                      "status": "passed",
+                      "duration": 3422,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-28T05:43:23.844Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b417b6362a8f8ef4a0a1-9b90d2d9d1db0ea5ab2f",
+              "file": "test_frontend_flow.spec.ts",
+              "line": 777,
+              "column": 7
+            },
+            {
+              "title": "报告页面 - 标题层级",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 5,
+                      "status": "passed",
+                      "duration": 3299,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "========================================\n"
+                        },
+                        {
+                          "text": "前端交互流程测试完成\n"
+                        },
+                        {
+                          "text": "========================================\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-28T05:43:27.276Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b417b6362a8f8ef4a0a1-38716bf42f3fa50a2398",
+              "file": "test_frontend_flow.spec.ts",
+              "line": 795,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-02-28T05:43:15.409Z",
+    "duration": 72741.582,
+    "expected": 24,
+    "skipped": 0,
+    "unexpected": 6,
+    "flaky": 0
+  }
+}

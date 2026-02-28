@@ -1,0 +1,131 @@
+# Docker Compose - 开发环境配置
+# =====================================
+# 特性:
+# - 代码热重载 (通过 volume 挂载)
+# - 调试模式启用
+# - 详细日志输出
+# - 自动重载
+# 
+# 使用方法:
+# docker-compose -f docker-compose.dev.yml up -d
+# 或
+# ./scripts/dev-start.sh
+# =====================================
+
+version: '3.8'
+
+services:
+  # FastAPI 应用服务 - 开发模式
+  app:
+    build: 
+      context: .
+      dockerfile: Dockerfile
+      target: development  # 使用开发阶段构建
+    container_name: job-hunting-app-dev
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      - APP_ENV=development
+      - DEBUG=true
+      - LOG_LEVEL=DEBUG
+      - PYTHONUNBUFFERED=1  # 无缓冲输出，方便查看日志
+    env_file:
+      - .env
+    volumes:
+      # 代码热重载 - 挂载源代码目录
+      - ./app:/app/app:cached
+      - ./cli.py:/app/cli.py:cached
+      # 数据目录
+      - ./logs:/app/logs
+      - ./data:/app/data
+      - ./reports:/app/reports
+      - ./uploads:/app/uploads
+      # 排除目录（使用匿名卷，不覆盖容器内的依赖）
+      - /app/__pycache__
+      - /app/.pytest_cache
+      - /app/.mypy_cache
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    networks:
+      - job-hunting-network-dev
+    # 开发模式：启用热重载和调试
+    command: >
+      uvicorn app.main:app 
+      --host 0.0.0.0 
+      --port 8000 
+      --reload 
+      --reload-dir /app/app
+      --log-level debug
+    stdin_open: true  # 支持交互式调试
+    tty: true
+
+  # PostgreSQL 数据库 - 开发环境
+  db:
+    image: postgres:15-alpine
+    container_name: job-hunting-db-dev
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${DB_USER:-postgres}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-postgres}
+      POSTGRES_DB: ${DB_NAME:-job_hunting_dev}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data_dev:/var/lib/postgresql/data
+      - ./init.sql:/docker-entrypoint-initdb.d/init.sql
+    networks:
+      - job-hunting-network-dev
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${DB_USER:-postgres}"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  # Redis 缓存 - 开发环境
+  redis:
+    image: redis:7-alpine
+    container_name: job-hunting-redis-dev
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data_dev:/data
+    networks:
+      - job-hunting-network-dev
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  # 可选: 开发工具 - Jupyter Notebook (用于调试和数据探索)
+  # jupyter:
+  #   build:
+  #     context: .
+  #     dockerfile: Dockerfile
+  #     target: development
+  #   container_name: job-hunting-jupyter-dev
+  #   ports:
+  #     - "8888:8888"
+  #   volumes:
+  #     - ./notebooks:/app/notebooks
+  #     - ./app:/app/app:cached
+  #   environment:
+  #     - JUPYTER_ENABLE_LAB=yes
+  #   command: jupyter lab --ip=0.0.0.0 --port=8888 --no-browser --allow-root
+  #   networks:
+  #     - job-hunting-network-dev
+  #   profiles:
+  #     - jupyter
+
+volumes:
+  postgres_data_dev:
+  redis_data_dev:
+
+networks:
+  job-hunting-network-dev:
+    driver: bridge

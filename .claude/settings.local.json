@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl:*)",
+      "Bash(python:*)",
+      "Bash(pip show:*)",
+      "Bash(where npm)",
+      "Bash(pip install:*)",
+      "Bash(set:*)",
+      "Bash(venv/Scripts/python -c \":*)",
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:smithery.ai)",
+      "Bash(playwright install:*)",
+      "WebFetch(domain:blog.csdn.net)"
+    ]
+  }
+}
